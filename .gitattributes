@@ -1,0 +1,2 @@
+# Preserve signed PowerShell files byte-for-byte when committing on Windows.
+*.ps1 -text
